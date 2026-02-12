@@ -1,0 +1,212 @@
+/* ================= GLOBAL ================= */
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+/* ================= HEADER ================= */
+.header-cantainer {
+  margin: 4px auto;
+  padding: 0px 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgb(242, 255, 255);
+  box-shadow: 0px 0px 15px black;
+  flex-wrap: wrap;
+}
+
+.header-cantainer img {
+  padding: 15px;
+  height: 80px;
+  border-radius: 50%;
+}
+
+/* ================= NAV ================= */
+.nav-cantainer {
+  display: flex;
+  gap: 15px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+/* Common LI style */
+.nav-cantainer li {
+  list-style: none;
+  padding: 15px 30px;
+  border: 2px solid black;
+  border-radius: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Links */
+.nav-cantainer a {
+  text-decoration: none;
+  font-size: 18px;
+  color: black;
+  position: relative;
+  z-index: 5;
+}
+
+/* ================= HERO HEADING ================= */
+.card-first-h1cantainer {
+  background-color: aliceblue;
+  padding: 50px 20px;
+}
+
+.card-first-h1cantainer h1 {
+  text-align: center;
+  font-size: 60px;
+  -webkit-text-stroke: 2px rgb(159, 237, 132);
+  color: transparent;
+  background-image: url("https://images.pexels.com/photos/33438225/pexels-photo-33438225.jpeg"),
+    linear-gradient(red, blue, green, yellow);
+  background-size: cover;
+  background-position: center;
+  -webkit-background-clip: text;
+  background-blend-mode: overlay;
+}
+
+/* ================= CARD SECTION 1 ================= */
+.card-first-cantainer {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  padding: 40px 20px;
+}
+
+.card-cantainer {
+  max-width: 320px;
+  padding: 30px 20px;
+  background-color: rgb(234, 234, 234);
+  border-radius: 10px;
+  border: 1px solid red;
+  box-shadow: 5px 5px 8px rgb(39, 39, 39);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.card-cantainer:hover {
+  transform: scale(1.05);
+}
+
+/* ================= CARD SECTION 2 ================= */
+.card-second-section {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  padding: 50px 20px;
+  background-color: rgba(237, 251, 255, 0.788);
+}
+
+.card-section {
+  max-width: 320px;
+  padding: 30px 20px;
+  background-color: rgb(234, 234, 234);
+  border-radius: 10px;
+  border: 1px solid red;
+  box-shadow: 5px 5px 5px rgb(39, 39, 39);
+  transition: 0.3s;
+}
+
+.card-section:hover {
+  transform: scale(1.05);
+}
+
+/* ================= LIST SECTION ================= */
+.list-cantiner {
+  padding: 20px 0;
+}
+
+.list-items {
+  height: auto;
+  padding: 25px 30px;
+  margin-bottom: 10px;
+  background-color: rgb(233, 196, 209);
+  list-style: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.list-items span {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Hover background */
+.list-items::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: orange;
+  top: -100%;
+  left: 0;
+  transition: 0.3s;
+}
+
+.list-items:hover::after {
+  top: 0;
+}
+
+/* Hover image (desktop only feel) */
+.list-items img {
+  height: 220px;
+  width: 180px;
+  position: fixed;
+  right: 20%;
+  top: 40%;
+  border-radius: 6px;
+  opacity: 0;
+  transform: scale(0.3);
+  transition: 0.4s;
+  z-index: 10;
+}
+
+.list-items:hover img {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .header-cantainer {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .nav-cantainer {
+    justify-content: center;
+  }
+
+  .card-first-h1cantainer h1 {
+    font-size: 40px;
+  }
+
+  .list-items img {
+    display: none; /* 👈 mobile pe hover image band */
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-cantainer li {
+    padding: 12px 20px;
+  }
+
+  .nav-cantainer a {
+    font-size: 16px;
+  }
+
+  .card-first-h1cantainer h1 {
+    font-size: 32px;
+  }
+}
